@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-22 06:17:00",
+ "generated": "2026-11-29 06:17:01",
  "schema": "event_calendar/v1",
- "asof": "2026-11-22",
+ "asof": "2026-11-29",
  "params_version": "2026-09-27",
  "horizon_days": 120,
  "health": {
@@ -18,29 +18,6 @@
   "us_calendar": "NYSE 規則 + ^GSPC 實際交易日 (過去)"
  },
  "events": [
-  {
-   "date": "2026-11-26",
-   "tw_session": "2026-11-27",
-   "prev_td": "2026-11-26",
-   "event_type": "us_holiday_no_session",
-   "title_zh": "前一晚美股休市 (感恩節)",
-   "date_confidence": "scheduled",
-   "source": "NYSE 規則",
-   "n_us": 0,
-   "closed_weekdays": 0,
-   "beyond_horizon": false
-  },
-  {
-   "date": "2026-11-28",
-   "tw_session": "2026-11-27",
-   "event_type": "tw_local_election",
-   "date_confidence": "confirmed",
-   "source": "中選會",
-   "role": "T-1",
-   "ledger_tag": "tw_local_2026_T-1",
-   "title_zh": "九合一地方選舉 (週六投票)：選前最後交易日 (T-1)，當日收盤發布的機率帶涵蓋投票週末 (寫入帳本事後檢查)",
-   "beyond_horizon": false
-  },
   {
    "date": "2026-11-28",
    "tw_session": "2026-11-30",
@@ -361,7 +338,7 @@
    "source": "NYSE 規則",
    "n_us": 0,
    "closed_weekdays": 0,
-   "beyond_horizon": true
+   "beyond_horizon": false
   },
   {
    "date": "2027-04-02",
@@ -433,6 +410,28 @@
    "source": "TWSE holidaySchedule API",
    "n_us": 1,
    "next_td": "2027-05-03",
+   "beyond_horizon": true
+  },
+  {
+   "date": "2027-04-30",
+   "tw_session": "2027-05-03",
+   "prev_td": "2027-04-29",
+   "event_type": "post_closure_session",
+   "title_zh": "勞動節連假後復市 (休 1 個平日，含 2 個美股交易日)",
+   "date_confidence": "confirmed",
+   "source": "TWSE holidaySchedule API",
+   "n_us": 2,
+   "closed_weekdays": 1,
+   "range_k1_factor": 1.414,
+   "beyond_horizon": true
+  },
+  {
+   "date": "2027-05-07",
+   "tw_session": "2027-05-10",
+   "event_type": "us_nfp",
+   "title_zh": "美國 4 月非農就業 (估計)",
+   "date_confidence": "estimated",
+   "source": "規則估計：月初第一個週五；待 BLS 公告",
    "beyond_horizon": true
   }
  ]
