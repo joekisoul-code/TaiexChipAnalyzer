@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-06 06:14:21",
+ "generated": "2026-12-13 06:15:31",
  "schema": "event_calendar/v1",
- "asof": "2026-12-06",
+ "asof": "2026-12-13",
  "params_version": "2026-09-27",
  "horizon_days": 120,
  "health": {
@@ -18,24 +18,6 @@
   "us_calendar": "NYSE 規則 + ^GSPC 實際交易日 (過去)"
  },
  "events": [
-  {
-   "date": "2026-12-09",
-   "tw_session": "2026-12-10",
-   "event_type": "fomc",
-   "title_zh": "FOMC 利率決策 + 經濟預測 (SEP)",
-   "date_confidence": "scheduled",
-   "source": "federalreserve.gov fomccalendars",
-   "beyond_horizon": false
-  },
-  {
-   "date": "2026-12-10",
-   "tw_session": "2026-12-11",
-   "event_type": "us_cpi",
-   "title_zh": "美國 11 月 CPI",
-   "date_confidence": "scheduled",
-   "source": "bls.gov CPI schedule",
-   "beyond_horizon": false
-  },
   {
    "date": "2026-12-17",
    "tw_session": "2026-12-18",
@@ -333,7 +315,7 @@
    "n_us": 3,
    "closed_weekdays": 2,
    "range_k1_factor": 1.732,
-   "beyond_horizon": true
+   "beyond_horizon": false
   },
   {
    "date": "2027-04-02",
@@ -342,7 +324,7 @@
    "title_zh": "美國 3 月非農就業 (估計)",
    "date_confidence": "estimated",
    "source": "規則估計：月初第一個週五；待 BLS 公告",
-   "beyond_horizon": true
+   "beyond_horizon": false
   },
   {
    "date": "2027-04-13",
