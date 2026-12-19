@@ -1,24 +1,24 @@
 {
  "1": {
-  "n": 3157,
-  "rank_ic": 0.153,
-  "ic_year_mean": 0.151,
+  "n": 3162,
+  "rank_ic": 0.151,
+  "ic_year_mean": 0.15,
   "ic_positive_years": "12/13",
   "base_hit": 0.549,
   "base_mean": 0.05,
   "bin_hit": [
-   0.459,
-   0.513,
-   0.558,
-   0.588,
-   0.625
+   0.461,
+   0.521,
+   0.555,
+   0.581,
+   0.627
   ],
   "bin_mean": [
-   -0.17,
-   -0.03,
-   0.05,
-   0.12,
-   0.3
+   -0.16,
+   -0.02,
+   0.03,
+   0.11,
+   0.31
   ],
   "spread_top_bottom": 0.47,
   "by_year": [
@@ -49,7 +49,7 @@
    {
     "year": 2017,
     "n": 246.0,
-    "ic": -0.003,
+    "ic": -0.005,
     "top_q_mean": 0.03,
     "bot_q_mean": 0.12,
     "base_mean": 0.06
@@ -57,7 +57,7 @@
    {
     "year": 2018,
     "n": 247.0,
-    "ic": 0.163,
+    "ic": 0.171,
     "top_q_mean": 0.073,
     "bot_q_mean": -0.368,
     "base_mean": -0.041
@@ -65,91 +65,91 @@
    {
     "year": 2019,
     "n": 242.0,
-    "ic": 0.18,
-    "top_q_mean": 0.247,
-    "bot_q_mean": -0.053,
+    "ic": 0.172,
+    "top_q_mean": 0.231,
+    "bot_q_mean": -0.084,
     "base_mean": 0.1
    },
    {
     "year": 2020,
     "n": 245.0,
-    "ic": 0.267,
-    "top_q_mean": 0.482,
-    "bot_q_mean": -0.422,
+    "ic": 0.269,
+    "top_q_mean": 0.526,
+    "bot_q_mean": -0.408,
     "base_mean": 0.094
    },
    {
     "year": 2021,
     "n": 244.0,
-    "ic": 0.144,
+    "ic": 0.146,
     "top_q_mean": 0.331,
-    "bot_q_mean": 0.077,
+    "bot_q_mean": 0.036,
     "base_mean": 0.089
    },
    {
     "year": 2022,
     "n": 246.0,
-    "ic": 0.232,
-    "top_q_mean": 0.464,
-    "bot_q_mean": -0.439,
+    "ic": 0.229,
+    "top_q_mean": 0.43,
+    "bot_q_mean": -0.447,
     "base_mean": -0.094
    },
    {
     "year": 2023,
     "n": 239.0,
-    "ic": 0.182,
-    "top_q_mean": 0.382,
+    "ic": 0.176,
+    "top_q_mean": 0.363,
     "bot_q_mean": -0.067,
     "base_mean": 0.098
    },
    {
     "year": 2024,
     "n": 242.0,
-    "ic": 0.16,
-    "top_q_mean": 0.257,
-    "bot_q_mean": -0.074,
+    "ic": 0.167,
+    "top_q_mean": 0.243,
+    "bot_q_mean": -0.083,
     "base_mean": 0.11
    },
    {
     "year": 2025,
     "n": 243.0,
-    "ic": 0.088,
-    "top_q_mean": 0.283,
-    "bot_q_mean": 0.091,
+    "ic": 0.092,
+    "top_q_mean": 0.323,
+    "bot_q_mean": 0.069,
     "base_mean": 0.115
    },
    {
     "year": 2026,
-    "n": 227.0,
-    "ic": 0.301,
-    "top_q_mean": 0.738,
-    "bot_q_mean": -0.791,
-    "base_mean": 0.124
+    "n": 232.0,
+    "ic": 0.284,
+    "top_q_mean": 0.81,
+    "bot_q_mean": -0.674,
+    "base_mean": 0.14
    }
   ]
  },
  "2": {
-  "n": 3156,
-  "rank_ic": 0.095,
+  "n": 3161,
+  "rank_ic": 0.096,
   "ic_year_mean": 0.102,
   "ic_positive_years": "11/13",
   "base_hit": 0.559,
   "base_mean": 0.11,
   "bin_hit": [
-   0.512,
-   0.547,
-   0.528,
-   0.605,
-   0.604
+   0.503,
+   0.552,
+   0.532,
+   0.604,
+   0.603
   ],
   "bin_mean": [
-   -0.09,
-   0.07,
-   0.02,
+   -0.1,
+   0.08,
+   0.04,
    0.2,
-   0.34
+   0.32
   ],
-  "spread_top_bottom": 0.43,
+  "spread_top_bottom": 0.42,
   "by_year": [
    {
     "year": 2014,
@@ -178,7 +178,7 @@
    {
     "year": 2017,
     "n": 246.0,
-    "ic": -0.06,
+    "ic": -0.063,
     "top_q_mean": 0.047,
     "bot_q_mean": 0.245,
     "base_mean": 0.123
@@ -186,99 +186,99 @@
    {
     "year": 2018,
     "n": 247.0,
-    "ic": 0.061,
-    "top_q_mean": -0.051,
-    "bot_q_mean": -0.136,
+    "ic": 0.072,
+    "top_q_mean": 0.104,
+    "bot_q_mean": -0.212,
     "base_mean": -0.09
    },
    {
     "year": 2019,
     "n": 242.0,
-    "ic": 0.108,
-    "top_q_mean": 0.3,
-    "bot_q_mean": -0.054,
+    "ic": 0.102,
+    "top_q_mean": 0.438,
+    "bot_q_mean": 0.05,
     "base_mean": 0.203
    },
    {
     "year": 2020,
     "n": 245.0,
-    "ic": 0.233,
-    "top_q_mean": 1.107,
-    "bot_q_mean": -0.312,
+    "ic": 0.229,
+    "top_q_mean": 0.914,
+    "bot_q_mean": -0.307,
     "base_mean": 0.19
    },
    {
     "year": 2021,
     "n": 244.0,
-    "ic": 0.125,
-    "top_q_mean": 0.624,
-    "bot_q_mean": -0.044,
+    "ic": 0.13,
+    "top_q_mean": 0.564,
+    "bot_q_mean": -0.069,
     "base_mean": 0.182
    },
    {
     "year": 2022,
     "n": 246.0,
-    "ic": 0.159,
-    "top_q_mean": 0.316,
-    "bot_q_mean": -0.807,
+    "ic": 0.164,
+    "top_q_mean": 0.388,
+    "bot_q_mean": -0.872,
     "base_mean": -0.194
    },
    {
     "year": 2023,
     "n": 239.0,
-    "ic": 0.153,
-    "top_q_mean": 0.388,
+    "ic": 0.151,
+    "top_q_mean": 0.448,
     "bot_q_mean": -0.113,
     "base_mean": 0.19
    },
    {
     "year": 2024,
     "n": 242.0,
-    "ic": 0.064,
-    "top_q_mean": 0.351,
-    "bot_q_mean": 0.158,
+    "ic": 0.068,
+    "top_q_mean": 0.366,
+    "bot_q_mean": -0.088,
     "base_mean": 0.229
    },
    {
     "year": 2025,
     "n": 243.0,
-    "ic": 0.053,
-    "top_q_mean": 0.136,
-    "bot_q_mean": 0.307,
+    "ic": 0.048,
+    "top_q_mean": 0.175,
+    "bot_q_mean": 0.352,
     "base_mean": 0.24
    },
    {
     "year": 2026,
-    "n": 226.0,
-    "ic": 0.22,
-    "top_q_mean": 1.422,
-    "bot_q_mean": -0.757,
-    "base_mean": 0.263
+    "n": 231.0,
+    "ic": 0.207,
+    "top_q_mean": 1.442,
+    "bot_q_mean": -0.602,
+    "base_mean": 0.27
    }
   ]
  },
  "3": {
-  "n": 3155,
+  "n": 3160,
   "rank_ic": 0.068,
-  "ic_year_mean": 0.08,
-  "ic_positive_years": "11/13",
+  "ic_year_mean": 0.079,
+  "ic_positive_years": "10/13",
   "base_hit": 0.562,
   "base_mean": 0.16,
   "bin_hit": [
    0.517,
-   0.532,
-   0.583,
-   0.59,
-   0.586
+   0.525,
+   0.584,
+   0.598,
+   0.584
   ],
   "bin_mean": [
-   0.0,
-   0.09,
-   0.16,
-   0.23,
-   0.34
+   0.01,
+   0.04,
+   0.17,
+   0.29,
+   0.29
   ],
-  "spread_top_bottom": 0.34,
+  "spread_top_bottom": 0.28,
   "by_year": [
    {
     "year": 2014,
@@ -307,107 +307,107 @@
    {
     "year": 2017,
     "n": 246.0,
-    "ic": -0.042,
-    "top_q_mean": 0.061,
+    "ic": -0.044,
+    "top_q_mean": -0.003,
     "bot_q_mean": 0.364,
     "base_mean": 0.185
    },
    {
     "year": 2018,
     "n": 247.0,
-    "ic": 0.078,
-    "top_q_mean": 0.26,
-    "bot_q_mean": -0.207,
+    "ic": 0.091,
+    "top_q_mean": 0.168,
+    "bot_q_mean": -0.2,
     "base_mean": -0.144
    },
    {
     "year": 2019,
     "n": 242.0,
-    "ic": 0.056,
-    "top_q_mean": 0.465,
-    "bot_q_mean": 0.217,
+    "ic": 0.043,
+    "top_q_mean": 0.381,
+    "bot_q_mean": 0.18,
     "base_mean": 0.305
    },
    {
     "year": 2020,
     "n": 245.0,
-    "ic": 0.208,
-    "top_q_mean": 1.036,
-    "bot_q_mean": 0.156,
+    "ic": 0.206,
+    "top_q_mean": 0.574,
+    "bot_q_mean": 0.044,
     "base_mean": 0.296
    },
    {
     "year": 2021,
     "n": 244.0,
-    "ic": 0.093,
-    "top_q_mean": 0.599,
-    "bot_q_mean": -0.059,
+    "ic": 0.103,
+    "top_q_mean": 0.6,
+    "bot_q_mean": -0.137,
     "base_mean": 0.275
    },
    {
     "year": 2022,
     "n": 246.0,
-    "ic": 0.138,
+    "ic": 0.142,
     "top_q_mean": 0.16,
-    "bot_q_mean": -0.825,
+    "bot_q_mean": -0.87,
     "base_mean": -0.29
    },
    {
     "year": 2023,
     "n": 239.0,
-    "ic": 0.048,
-    "top_q_mean": 0.486,
-    "bot_q_mean": 0.301,
+    "ic": 0.057,
+    "top_q_mean": 0.463,
+    "bot_q_mean": 0.313,
     "base_mean": 0.28
    },
    {
     "year": 2024,
     "n": 242.0,
-    "ic": 0.003,
-    "top_q_mean": 0.187,
-    "bot_q_mean": 0.544,
+    "ic": -0.001,
+    "top_q_mean": 0.359,
+    "bot_q_mean": 0.483,
     "base_mean": 0.357
    },
    {
     "year": 2025,
     "n": 243.0,
-    "ic": 0.072,
-    "top_q_mean": 0.137,
-    "bot_q_mean": 0.519,
+    "ic": 0.071,
+    "top_q_mean": 0.229,
+    "bot_q_mean": 0.449,
     "base_mean": 0.359
    },
    {
     "year": 2026,
-    "n": 225.0,
-    "ic": 0.254,
-    "top_q_mean": 1.437,
-    "bot_q_mean": -1.009,
-    "base_mean": 0.389
+    "n": 230.0,
+    "ic": 0.236,
+    "top_q_mean": 1.174,
+    "bot_q_mean": -1.007,
+    "base_mean": 0.375
    }
   ]
  },
  "5": {
-  "n": 3153,
+  "n": 3158,
   "rank_ic": 0.063,
-  "ic_year_mean": 0.084,
+  "ic_year_mean": 0.082,
   "ic_positive_years": "11/13",
   "base_hit": 0.582,
   "base_mean": 0.27,
   "bin_hit": [
-   0.572,
-   0.549,
-   0.613,
-   0.605,
-   0.572
+   0.563,
+   0.544,
+   0.612,
+   0.61,
+   0.579
   ],
   "bin_mean": [
-   0.11,
+   0.06,
    0.1,
-   0.29,
-   0.42,
-   0.44
+   0.28,
+   0.48,
+   0.42
   ],
-  "spread_top_bottom": 0.33,
+  "spread_top_bottom": 0.36,
   "by_year": [
    {
     "year": 2014,
@@ -436,7 +436,7 @@
    {
     "year": 2017,
     "n": 246.0,
-    "ic": 0.039,
+    "ic": 0.038,
     "top_q_mean": 0.101,
     "bot_q_mean": 0.139,
     "base_mean": 0.313
@@ -444,99 +444,99 @@
    {
     "year": 2018,
     "n": 247.0,
-    "ic": 0.077,
-    "top_q_mean": 0.314,
-    "bot_q_mean": -0.379,
+    "ic": 0.082,
+    "top_q_mean": 0.421,
+    "bot_q_mean": -0.44,
     "base_mean": -0.238
    },
    {
     "year": 2019,
     "n": 242.0,
-    "ic": 0.159,
-    "top_q_mean": 0.664,
-    "bot_q_mean": 0.093,
+    "ic": 0.164,
+    "top_q_mean": 0.712,
+    "bot_q_mean": 0.072,
     "base_mean": 0.486
    },
    {
     "year": 2020,
     "n": 245.0,
-    "ic": 0.125,
-    "top_q_mean": 0.359,
-    "bot_q_mean": 0.361,
+    "ic": 0.141,
+    "top_q_mean": 0.347,
+    "bot_q_mean": 0.214,
     "base_mean": 0.534
    },
    {
     "year": 2021,
     "n": 244.0,
-    "ic": 0.223,
-    "top_q_mean": 0.818,
-    "bot_q_mean": -0.973,
+    "ic": 0.219,
+    "top_q_mean": 0.672,
+    "bot_q_mean": -1.016,
     "base_mean": 0.43
    },
    {
     "year": 2022,
     "n": 246.0,
-    "ic": 0.072,
-    "top_q_mean": -0.648,
-    "bot_q_mean": -0.729,
+    "ic": 0.063,
+    "top_q_mean": -0.893,
+    "bot_q_mean": -0.835,
     "base_mean": -0.459
    },
    {
     "year": 2023,
     "n": 239.0,
-    "ic": 0.048,
-    "top_q_mean": 0.684,
-    "bot_q_mean": 0.653,
+    "ic": 0.031,
+    "top_q_mean": 0.615,
+    "bot_q_mean": 0.672,
     "base_mean": 0.443
    },
    {
     "year": 2024,
     "n": 242.0,
-    "ic": -0.055,
-    "top_q_mean": 0.409,
-    "bot_q_mean": 0.868,
+    "ic": -0.035,
+    "top_q_mean": 0.349,
+    "bot_q_mean": 0.835,
     "base_mean": 0.614
    },
    {
     "year": 2025,
     "n": 243.0,
-    "ic": 0.063,
-    "top_q_mean": 0.214,
-    "bot_q_mean": 0.619,
+    "ic": 0.077,
+    "top_q_mean": 0.503,
+    "bot_q_mean": 0.599,
     "base_mean": 0.587
    },
    {
     "year": 2026,
-    "n": 223.0,
-    "ic": 0.371,
-    "top_q_mean": 2.908,
-    "bot_q_mean": -1.621,
-    "base_mean": 0.662
+    "n": 228.0,
+    "ic": 0.321,
+    "top_q_mean": 2.661,
+    "bot_q_mean": -1.512,
+    "base_mean": 0.587
    }
   ]
  },
  "10": {
-  "n": 3148,
-  "rank_ic": 0.07,
-  "ic_year_mean": 0.095,
+  "n": 3153,
+  "rank_ic": 0.065,
+  "ic_year_mean": 0.091,
   "ic_positive_years": "8/13",
-  "base_hit": 0.603,
-  "base_mean": 0.56,
+  "base_hit": 0.602,
+  "base_mean": 0.54,
   "bin_hit": [
-   0.592,
-   0.59,
-   0.606,
-   0.606,
-   0.619
+   0.594,
+   0.589,
+   0.607,
+   0.608,
+   0.61
   ],
   "bin_mean": [
-   0.33,
-   0.48,
-   0.38,
+   0.37,
+   0.5,
+   0.34,
    0.66,
-   0.92
+   0.83
   ],
-  "spread_top_bottom": 0.59,
+  "spread_top_bottom": 0.46,
   "by_year": [
    {
     "year": 2014,
@@ -565,7 +565,7 @@
    {
     "year": 2017,
     "n": 246.0,
-    "ic": 0.107,
+    "ic": 0.105,
     "top_q_mean": 1.013,
     "bot_q_mean": 0.513,
     "base_mean": 0.627
@@ -573,47 +573,47 @@
    {
     "year": 2018,
     "n": 247.0,
-    "ic": 0.267,
+    "ic": 0.27,
     "top_q_mean": 0.427,
-    "bot_q_mean": -1.198,
+    "bot_q_mean": -1.459,
     "base_mean": -0.441
    },
    {
     "year": 2019,
     "n": 242.0,
-    "ic": 0.261,
-    "top_q_mean": 2.041,
-    "bot_q_mean": 0.473,
+    "ic": 0.26,
+    "top_q_mean": 2.084,
+    "bot_q_mean": 0.372,
     "base_mean": 0.944
    },
    {
     "year": 2020,
     "n": 245.0,
-    "ic": -0.033,
+    "ic": -0.039,
     "top_q_mean": -0.447,
-    "bot_q_mean": 1.947,
+    "bot_q_mean": 1.868,
     "base_mean": 1.134
    },
    {
     "year": 2021,
     "n": 244.0,
-    "ic": 0.306,
-    "top_q_mean": 1.755,
-    "bot_q_mean": -1.416,
+    "ic": 0.299,
+    "top_q_mean": 1.667,
+    "bot_q_mean": -1.517,
     "base_mean": 0.787
    },
    {
     "year": 2022,
     "n": 246.0,
-    "ic": 0.077,
-    "top_q_mean": -0.96,
-    "bot_q_mean": -1.942,
+    "ic": 0.074,
+    "top_q_mean": -1.174,
+    "bot_q_mean": -1.959,
     "base_mean": -0.844
    },
    {
     "year": 2023,
     "n": 239.0,
-    "ic": 0.117,
+    "ic": 0.093,
     "top_q_mean": 1.059,
     "bot_q_mean": 0.024,
     "base_mean": 0.811
@@ -621,51 +621,51 @@
    {
     "year": 2024,
     "n": 242.0,
-    "ic": -0.093,
-    "top_q_mean": -0.244,
-    "bot_q_mean": 1.509,
+    "ic": -0.095,
+    "top_q_mean": -0.312,
+    "bot_q_mean": 1.38,
     "base_mean": 1.193
    },
    {
     "year": 2025,
     "n": 243.0,
-    "ic": -0.005,
-    "top_q_mean": 1.177,
-    "bot_q_mean": 1.905,
+    "ic": -0.004,
+    "top_q_mean": 1.448,
+    "bot_q_mean": 1.866,
     "base_mean": 1.251
    },
    {
     "year": 2026,
-    "n": 218.0,
-    "ic": 0.17,
-    "top_q_mean": 2.785,
-    "bot_q_mean": -1.291,
-    "base_mean": 1.432
+    "n": 223.0,
+    "ic": 0.155,
+    "top_q_mean": 2.171,
+    "bot_q_mean": -1.792,
+    "base_mean": 1.181
    }
   ]
  },
  "20": {
-  "n": 3138,
-  "rank_ic": 0.071,
-  "ic_year_mean": 0.191,
+  "n": 3143,
+  "rank_ic": 0.067,
+  "ic_year_mean": 0.187,
   "ic_positive_years": "10/13",
-  "base_hit": 0.621,
-  "base_mean": 1.11,
+  "base_hit": 0.62,
+  "base_mean": 1.1,
   "bin_hit": [
-   0.594,
-   0.614,
-   0.639,
+   0.591,
+   0.623,
+   0.634,
    0.64,
-   0.618
+   0.612
   ],
   "bin_mean": [
-   0.75,
-   0.7,
-   1.26,
-   1.04,
-   1.82
+   0.73,
+   0.78,
+   1.19,
+   1.08,
+   1.74
   ],
-  "spread_top_bottom": 1.07,
+  "spread_top_bottom": 1.01,
   "by_year": [
    {
     "year": 2014,
@@ -694,82 +694,82 @@
    {
     "year": 2017,
     "n": 246.0,
-    "ic": 0.288,
-    "top_q_mean": 2.806,
+    "ic": 0.29,
+    "top_q_mean": 2.846,
     "bot_q_mean": 1.169,
     "base_mean": 1.325
    },
    {
     "year": 2018,
     "n": 247.0,
-    "ic": 0.27,
-    "top_q_mean": 0.888,
-    "bot_q_mean": -1.691,
+    "ic": 0.273,
+    "top_q_mean": 0.937,
+    "bot_q_mean": -1.727,
     "base_mean": -0.901
    },
    {
     "year": 2019,
     "n": 242.0,
-    "ic": 0.265,
+    "ic": 0.262,
     "top_q_mean": 3.927,
-    "bot_q_mean": 1.214,
+    "bot_q_mean": 1.067,
     "base_mean": 1.682
    },
    {
     "year": 2020,
     "n": 245.0,
-    "ic": -0.004,
-    "top_q_mean": -0.276,
-    "bot_q_mean": 3.188,
+    "ic": -0.01,
+    "top_q_mean": -0.235,
+    "bot_q_mean": 3.287,
     "base_mean": 2.495
    },
    {
     "year": 2021,
     "n": 244.0,
-    "ic": 0.384,
-    "top_q_mean": 3.197,
-    "bot_q_mean": -0.25,
+    "ic": 0.366,
+    "top_q_mean": 3.128,
+    "bot_q_mean": -0.214,
     "base_mean": 1.375
    },
    {
     "year": 2022,
     "n": 246.0,
-    "ic": 0.24,
-    "top_q_mean": 2.931,
-    "bot_q_mean": -2.847,
+    "ic": 0.236,
+    "top_q_mean": 2.782,
+    "bot_q_mean": -2.759,
     "base_mean": -1.357
    },
    {
     "year": 2023,
     "n": 239.0,
-    "ic": 0.076,
-    "top_q_mean": 1.837,
+    "ic": 0.082,
+    "top_q_mean": 1.932,
     "bot_q_mean": 0.599,
     "base_mean": 1.414
    },
    {
     "year": 2024,
     "n": 242.0,
-    "ic": -0.064,
-    "top_q_mean": 1.702,
-    "bot_q_mean": 2.293,
+    "ic": -0.057,
+    "top_q_mean": 1.548,
+    "bot_q_mean": 2.163,
     "base_mean": 2.37
    },
    {
     "year": 2025,
     "n": 243.0,
-    "ic": -0.004,
-    "top_q_mean": 2.451,
-    "bot_q_mean": 5.169,
+    "ic": -0.002,
+    "top_q_mean": 2.452,
+    "bot_q_mean": 4.963,
     "base_mean": 2.716
    },
    {
     "year": 2026,
-    "n": 208.0,
-    "ic": 0.501,
-    "top_q_mean": 10.846,
-    "bot_q_mean": -4.434,
-    "base_mean": 2.698
+    "n": 213.0,
+    "ic": 0.466,
+    "top_q_mean": 9.86,
+    "bot_q_mean": -4.411,
+    "base_mean": 2.533
    }
   ]
  }

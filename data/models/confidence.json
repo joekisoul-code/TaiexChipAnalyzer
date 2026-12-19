@@ -1,117 +1,117 @@
 {
- "trained_at": "2026-12-13 17:32:37",
+ "trained_at": "2026-12-20 06:05:35",
  "night_min": 0.5,
  "tiers": {
   "1_base": {
-   "n_oos": 2665,
+   "n_oos": 2670,
    "base_up": 0.555,
    "model": "+asia+chip+px|ens",
    "高": {
-    "n": 424,
-    "cov": 0.159,
+    "n": 414,
+    "cov": 0.155,
     "hit": 0.616,
-    "yr_min": 0.5,
-    "yr_med": 0.623,
+    "yr_min": 0.474,
+    "yr_med": 0.615,
     "years": 11
    },
    "中": {
-    "n": 596,
-    "cov": 0.224,
-    "hit": 0.601,
-    "yr_min": 0.5,
-    "yr_med": 0.595,
-    "years": 11
-   },
-   "低": {
-    "n": 700,
-    "cov": 0.263,
-    "hit": 0.539,
-    "yr_min": 0.439,
-    "yr_med": 0.538,
-    "years": 11
-   }
-  },
-  "2_base": {
-   "n_oos": 2664,
-   "base_up": 0.562,
-   "model": "+asia+chip+px|lgb",
-   "高": {
-    "n": 385,
-    "cov": 0.145,
-    "hit": 0.616,
-    "yr_min": 0.5,
-    "yr_med": 0.606,
-    "years": 11
-   },
-   "中": {
-    "n": 596,
-    "cov": 0.224,
-    "hit": 0.576,
-    "yr_min": 0.5,
-    "yr_med": 0.571,
-    "years": 11
-   },
-   "低": {
-    "n": 720,
-    "cov": 0.27,
-    "hit": 0.54,
-    "yr_min": 0.427,
-    "yr_med": 0.522,
-    "years": 11
-   }
-  },
-  "3_base": {
-   "n_oos": 2663,
-   "base_up": 0.571,
-   "model": "+asia+chip+px|lgb",
-   "高": {
-    "n": 365,
-    "cov": 0.137,
-    "hit": 0.622,
-    "yr_min": 0.333,
-    "yr_med": 0.607,
-    "years": 11
-   },
-   "中": {
-    "n": 571,
-    "cov": 0.214,
-    "hit": 0.597,
-    "yr_min": 0.483,
+    "n": 616,
+    "cov": 0.231,
+    "hit": 0.607,
+    "yr_min": 0.515,
     "yr_med": 0.6,
     "years": 11
    },
    "低": {
-    "n": 723,
-    "cov": 0.271,
-    "hit": 0.56,
-    "yr_min": 0.42,
-    "yr_med": 0.548,
+    "n": 702,
+    "cov": 0.263,
+    "hit": 0.543,
+    "yr_min": 0.418,
+    "yr_med": 0.545,
+    "years": 11
+   }
+  },
+  "2_base": {
+   "n_oos": 2669,
+   "base_up": 0.562,
+   "model": "+asia+chip+px|lgb",
+   "高": {
+    "n": 365,
+    "cov": 0.137,
+    "hit": 0.625,
+    "yr_min": 0.516,
+    "yr_med": 0.625,
+    "years": 11
+   },
+   "中": {
+    "n": 607,
+    "cov": 0.227,
+    "hit": 0.573,
+    "yr_min": 0.478,
+    "yr_med": 0.569,
+    "years": 11
+   },
+   "低": {
+    "n": 729,
+    "cov": 0.273,
+    "hit": 0.547,
+    "yr_min": 0.429,
+    "yr_med": 0.53,
+    "years": 11
+   }
+  },
+  "3_base": {
+   "n_oos": 2668,
+   "base_up": 0.571,
+   "model": "+asia+chip+px|lgb",
+   "高": {
+    "n": 351,
+    "cov": 0.132,
+    "hit": 0.627,
+    "yr_min": 0.375,
+    "yr_med": 0.64,
+    "years": 11
+   },
+   "中": {
+    "n": 585,
+    "cov": 0.219,
+    "hit": 0.597,
+    "yr_min": 0.45,
+    "yr_med": 0.59,
+    "years": 11
+   },
+   "低": {
+    "n": 734,
+    "cov": 0.275,
+    "hit": 0.548,
+    "yr_min": 0.431,
+    "yr_med": 0.543,
     "years": 11
    }
   },
   "1_night": {
-   "n_oos": 1197,
-   "base_up": 0.551,
-   "model": "+asia|ens",
+   "n_oos": 1202,
+   "base_up": 0.552,
+   "model": "+asia+chip+px+xm|lgb",
    "高": {
-    "n": 384,
-    "cov": 0.321,
-    "hit": 0.888,
-    "yr_min": 0.853,
-    "yr_med": 0.9,
+    "n": 437,
+    "cov": 0.364,
+    "hit": 0.89,
+    "yr_min": 0.852,
+    "yr_med": 0.901,
     "years": 5
    },
    "中": {
-    "n": 315,
-    "cov": 0.263,
-    "hit": 0.79,
-    "yr_min": 0.694,
-    "yr_med": 0.795,
+    "n": 242,
+    "cov": 0.201,
+    "hit": 0.781,
+    "yr_min": 0.702,
+    "yr_med": 0.796,
     "years": 5
    },
    "低": {
-    "n": 2,
-    "cov": 0.002,
+    "n": 1,
+    "cov": 0.001,
     "hit": 1.0,
     "yr_min": null,
     "yr_med": null,
@@ -119,60 +119,60 @@
    }
   },
   "2_night": {
-   "n_oos": 1196,
-   "base_up": 0.553,
-   "model": "+asia+chip+px|lgb",
+   "n_oos": 1201,
+   "base_up": 0.552,
+   "model": "+asia+chip+px+xm|lgb",
    "高": {
-    "n": 372,
-    "cov": 0.311,
-    "hit": 0.774,
-    "yr_min": 0.727,
-    "yr_med": 0.747,
+    "n": 386,
+    "cov": 0.321,
+    "hit": 0.775,
+    "yr_min": 0.75,
+    "yr_med": 0.759,
     "years": 5
    },
    "中": {
-    "n": 340,
-    "cov": 0.284,
+    "n": 324,
+    "cov": 0.27,
     "hit": 0.688,
-    "yr_min": 0.603,
-    "yr_med": 0.683,
+    "yr_min": 0.607,
+    "yr_med": 0.711,
     "years": 5
    },
    "低": {
-    "n": 4,
-    "cov": 0.003,
-    "hit": 0.75,
+    "n": 3,
+    "cov": 0.002,
+    "hit": 1.0,
     "yr_min": null,
     "yr_med": null,
     "years": 0
    }
   },
   "3_night": {
-   "n_oos": 1195,
-   "base_up": 0.556,
+   "n_oos": 1200,
+   "base_up": 0.557,
    "model": "+asia+chip+px+xm|lgb",
    "高": {
-    "n": 360,
-    "cov": 0.301,
-    "hit": 0.714,
+    "n": 365,
+    "cov": 0.304,
+    "hit": 0.712,
     "yr_min": 0.699,
     "yr_med": 0.714,
     "years": 5
    },
    "中": {
-    "n": 317,
-    "cov": 0.265,
-    "hit": 0.618,
-    "yr_min": 0.569,
-    "yr_med": 0.659,
+    "n": 298,
+    "cov": 0.248,
+    "hit": 0.601,
+    "yr_min": 0.53,
+    "yr_med": 0.617,
     "years": 5
    },
    "低": {
-    "n": 23,
-    "cov": 0.019,
-    "hit": 0.565,
-    "yr_min": 0.429,
-    "yr_med": 0.604,
+    "n": 17,
+    "cov": 0.014,
+    "hit": 0.529,
+    "yr_min": 0.333,
+    "yr_med": 0.541,
     "years": 2
    }
   }
