@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20 06:12:45",
+ "generated": "2026-12-27 06:18:24",
  "schema": "event_calendar/v1",
- "asof": "2026-12-20",
+ "asof": "2026-12-27",
  "params_version": "2026-09-27",
  "horizon_days": 120,
  "health": {
@@ -18,33 +18,6 @@
   "us_calendar": "NYSE 規則 + ^GSPC 實際交易日 (過去)"
  },
  "events": [
-  {
-   "date": "2026-12-24",
-   "tw_session": "2026-12-24",
-   "event_type": "pre_holiday_session",
-   "title_zh": "行憲紀念日連假前最後交易日",
-   "date_confidence": "confirmed",
-   "source": "TWSE holidaySchedule API",
-   "n_us": 1,
-   "next_td": "2026-12-28",
-   "beyond_horizon": false
-  },
-  {
-   "date": "2026-12-24",
-   "tw_session": "2026-12-24",
-   "event_type": "tw_yearend_last5",
-   "title_zh": "台股年底最後 5 個交易日 (12-24~12-31)",
-   "date_confidence": "confirmed",
-   "source": "TWSE holidaySchedule API",
-   "window": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "beyond_horizon": false
-  },
   {
    "date": "2026-12-25",
    "tw_session": "2026-12-28",
@@ -385,6 +358,36 @@
    "title_zh": "美國 4 月 CPI (估計)",
    "date_confidence": "estimated",
    "source": "規則估計：月 10~15 日週中；待 BLS 公告",
+   "beyond_horizon": true
+  },
+  {
+   "date": "2027-05-31",
+   "tw_session": "2027-05-31",
+   "event_type": "msci_rebalance",
+   "title_zh": "MSCI 季度調整生效 (規則估計，日期待 MSCI 公告)",
+   "date_confidence": "low",
+   "source": "規則：2/5/8/11 月最後交易日；11 月遇感恩節可能提前",
+   "beyond_horizon": true
+  },
+  {
+   "date": "2027-05-31",
+   "tw_session": "2027-06-01",
+   "prev_td": "2027-05-31",
+   "event_type": "us_holiday_no_session",
+   "title_zh": "前一晚美股休市 (陣亡將士紀念日)",
+   "date_confidence": "scheduled",
+   "source": "NYSE 規則",
+   "n_us": 0,
+   "closed_weekdays": 0,
+   "beyond_horizon": true
+  },
+  {
+   "date": "2027-06-04",
+   "tw_session": "2027-06-07",
+   "event_type": "us_nfp",
+   "title_zh": "美國 5 月非農就業 (估計)",
+   "date_confidence": "estimated",
+   "source": "規則估計：月初第一個週五；待 BLS 公告",
    "beyond_horizon": true
   }
  ]
